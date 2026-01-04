@@ -1,0 +1,74 @@
+{
+  "doctors": [
+    {
+      "Full_Name": "Dr. Abhilash Mishra",
+      "Years_of_Experience": 8,
+      "Consultation_Fees": 1500,
+      "Hospital_or_Clinic_Name": "Adi Arogyam Suman Ramesh Tulsiani Hospital",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Jamshed Dalal",
+      "Years_of_Experience": null,
+      "Consultation_Fees": null,
+      "Hospital_or_Clinic_Name": "Kokilaben Hospital",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Santosh Kumar Dora",
+      "Years_of_Experience": null,
+      "Consultation_Fees": null,
+      "Hospital_or_Clinic_Name": "Asian Heart Institute",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Chetan Bhambure",
+      "Years_of_Experience": 28,
+      "Consultation_Fees": 1000,
+      "Hospital_or_Clinic_Name": "Wockhardt Hospitals",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Ashish Mishra",
+      "Years_of_Experience": 15,
+      "Consultation_Fees": 1000,
+      "Hospital_or_Clinic_Name": "Wockhardt Hospitals",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Gulshan Rohra",
+      "Years_of_Experience": 15,
+      "Consultation_Fees": 2000,
+      "Hospital_or_Clinic_Name": "Wockhardt Hospitals",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Shoaib Padaria Fakhruddin",
+      "Years_of_Experience": 43,
+      "Consultation_Fees": 1500,
+      "Hospital_or_Clinic_Name": "Apollo Spectra Hospitals",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Mitt K Kothari",
+      "Years_of_Experience": 11,
+      "Consultation_Fees": 1500,
+      "Hospital_or_Clinic_Name": "DR. Mitt Kothari's CARDIOHEALTH CENTRE",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Ganesh Manudhane",
+      "Years_of_Experience": 14,
+      "Consultation_Fees": 1000,
+      "Hospital_or_Clinic_Name": "Aum Superspeciality Hospital",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. C. B. Munjewar",
+      "Years_of_Experience": 19,
+      "Consultation_Fees": 1500,
+      "Hospital_or_Clinic_Name": "FirstHeart Cardiac Super Speciality Centre",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    }
+  ]
+}

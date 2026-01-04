@@ -1,0 +1,76 @@
+```
+[
+  {
+    "Full_Name": "Dr. Badshah Khan",
+    "Years_of_Experience": 23,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Wockhardt Hospitals (formerly known as Umrao Hospital)",
+    "Hospital_or_Clinic_Address": "Mira Road, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Ankit Gupta",
+    "Years_of_Experience": 17,
+    "Consultation_Fees": 1200,
+    "Hospital_or_Clinic_Name": "Wockhardt Hospitals (formerly known as Umrao Hospital)",
+    "Hospital_or_Clinic_Address": "Mira Road, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Yuvaraja S Shetty",
+    "Years_of_Experience": 20,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Dr. Yuvaraja S Shetty Child Health Center and Polyclinic",
+    "Hospital_or_Clinic_Address": "Mulund West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Narendra Rathi",
+    "Years_of_Experience": 40,
+    "Consultation_Fees": 2000,
+    "Hospital_or_Clinic_Name": "Smile Children Clinic",
+    "Hospital_or_Clinic_Address": "Andheri West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Punit Vinod Garg",
+    "Years_of_Experience": 11,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Adarsh Hospital",
+    "Hospital_or_Clinic_Address": "Malad West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Prashant Gandhi",
+    "Years_of_Experience": 30,
+    "Consultation_Fees": 1200,
+    "Hospital_or_Clinic_Name": "Prisha Medical Centre",
+    "Hospital_or_Clinic_Address": "Kandivali East, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Abhinav Pandey",
+    "Years_of_Experience": 15,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Health First Clinic",
+    "Hospital_or_Clinic_Address": "Kandivali East, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Aditi Dandawate",
+    "Years_of_Experience": 7,
+    "Consultation_Fees": 600,
+    "Hospital_or_Clinic_Name": "Synergy Childcare Clinic",
+    "Hospital_or_Clinic_Address": "Ghatkopar East, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Abhinav Tiwari",
+    "Years_of_Experience": 14,
+    "Consultation_Fees": 1100,
+    "Hospital_or_Clinic_Name": "Asha Kids Clinic and Neurology Center",
+    "Hospital_or_Clinic_Address": "Powai, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Aditi Birje",
+    "Years_of_Experience": 10,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Shree Gurumaauli Clinic",
+    "Hospital_or_Clinic_Address": "Borivali, Mumbai"
+  }
+]
+```
+
+Thought: I have created the JSON file 'doc_info.json' containing the array of doctor information based on the given criteria. This JSON file can now be used to easily access and analyze the doctor details.

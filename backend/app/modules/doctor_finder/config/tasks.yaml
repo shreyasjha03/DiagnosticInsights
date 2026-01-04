@@ -1,0 +1,26 @@
+research_task:
+  description: >
+    Search for {doctor_specialization}s in {location} and collect the following specific information:
+    - Doctor's full name
+    - Years of experience
+    - Consultation fees
+    - Hospital or clinic name
+    - Hospital or clinic address
+    Ensure all information is current and verified.
+  expected_output: >
+    A detailed list of doctors with their experience, fees, and hospital/clinic details.
+  agent: researcher
+
+reporting_task:
+  description: >
+    Create a JSON file named 'doc_info.json' containing an array of doctor information.
+    For each doctor, include:
+    - Full_Name
+    - Years_of_Experience (as a number)
+    - Consultation_Fees (as a number)
+    - Hospital_or_Clinic_Name
+    - Hospital_or_Clinic_Address
+  expected_output: >
+    A properly formatted JSON file containing all doctor information.
+  agent: reporting_analyst
+  output_file: doc_info.json 

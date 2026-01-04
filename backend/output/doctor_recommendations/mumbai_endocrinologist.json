@@ -1,0 +1,45 @@
+Here is the complete content of the 'doc_info.json' file:
+
+```json
+{
+  "doctors": [
+    {
+      "Full_Name": "Dr. Nikhil Prabhu",
+      "Years_of_Experience": 17,
+      "Consultation_Fees": 700,
+      "Hospital_or_Clinic_Name": "Haut Diabetes Care",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Jagruti Parikh",
+      "Years_of_Experience": 35,
+      "Consultation_Fees": 1500,
+      "Hospital_or_Clinic_Name": "Om Diabetes Research Centers & Clinics",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Tushar Bandgar",
+      "Years_of_Experience": 27,
+      "Consultation_Fees": 1000,
+      "Hospital_or_Clinic_Name": "The Endocrine Clinic",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Kulin R Shah",
+      "Years_of_Experience": 28,
+      "Consultation_Fees": 1800,
+      "Hospital_or_Clinic_Name": "Doctors hub",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Sudhindra Kulkarni",
+      "Years_of_Experience": 35,
+      "Consultation_Fees": 2000,
+      "Hospital_or_Clinic_Name": "Glands Clinic",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    }
+  ]
+}
+```
+
+The 'doc_info.json' file contains an array of doctor information, including the full name, years of experience, consultation fees, hospital or clinic name, and hospital or clinic address for each doctor. The information is properly formatted in JSON format.

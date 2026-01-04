@@ -1,0 +1,59 @@
+Yashvi M. Patel
+Age : 21 Years
+Sex : Female
+UHID : 556
+Sample Collected At:
+125, Shiv complex, S G Road, Mumbai
+Sample Collected By:  Mr Suresh
+Ref. By: Dr. Hiren Shah
+DRLOGY PATHOLOGY LAB
+Accurate  | Caring  |  Instant
+ 105 -108, SMART VISION COMPLEX, HEALTHCARE ROAD, OPPOSITE HEALTHCARE COMPLEX. MUMBAI - 689578
+ 0123456789  | 0912345678
+drlogypathlab@drlogy.com
+www.drlogy.com
+Registered on: 02:31 PM 02 Dec, 2X
+Collected on: 03:11 PM 02 Dec, 2X
+Reported on: 04:35 PM 02 Dec, 2X
+Dr. Vimal Shah
+(MD, Pathologist)
+Medical Lab Technician
+(DMLT, BMLT)
+Dr. Payal Shah
+(MD, Pathologist)
+To Check Report Authenticity by Scanning QR Code on  Top                                                          Generated on :  02  Dec, 202X 05:00 PM                           Page 1 of 1
+Sample Collection 0123456789www.drlogy.com
+Smart Pathology Laboratory
+Drlogy.com
+Thanks for Reference                                                                          ****End of Report****
+Investigation                                                  Result                                   Reference Value       Unit
+HEPATITIS B PROFILE
+Primary Sample Type : Serum (3 ml) TAT: 4 hr (Normal : 4 - 8 hrs) 
+Hepatitis B Surface Antigen (HBsAg), Quantitative
+CMIA
+1.50 Reactive < 0.05 IU/mL
+Hepatitis B Surface Antibody (Anti-HBs)
+CMIA
+15.00 Reactive < 10.00 mIU/mL
+Hepatitis B Core Antibody (Anti- HBc), IgM
+CMIA
+2.50 Reactive < 1.00 Index
+Hepatitis B Core Antibody (Anti- HBc), Total
+CMIA
+3.50 Reactive < 1.00 Index
+Hepatitis Be Antigen (HBeAg)
+CMIA
+4.50 Reactive < 1.00 Index
+Hepatitis Be Antibody (Anti-HBe) 
+CMIA
+0.50 Reactive > 1.00 Index
+COMMENT :
+Interpretation Anti-HBc IgM Anti-HBc Total HBsAg Anti-HBs HBeAg Anti-HBe
+Incubation period of HBV infection - - + - - -
+Acute HBV infection + + + - + -
+Recent Resolving HBV infection + + - + - +
+Acute HBV infection in Core window + + - - - -
+Active Chronic HBV infection - + + - + -
+Chronic HBV Carrier state - + + - - +
+Resolved HBV infection - + - + - +
+HBV Immunity after Vaccination - - - + - -

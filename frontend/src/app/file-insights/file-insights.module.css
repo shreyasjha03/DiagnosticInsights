@@ -1,0 +1,504 @@
+.container {
+  display: flex;
+  height: 100vh;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* Document Type Tabs (15%) */
+.documentTabs {
+  width: 15%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  overflow-y: auto;
+}
+
+.documentTabs h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.tabList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tabButton {
+  width: 100%;
+  padding: 0.6rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tabButton:hover {
+  background: var(--hover-bg);
+  border-color: var(--primary-color);
+}
+
+.tabButton.active {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.documentType {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.fileName {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Document Viewer (35%) */
+.documentViewer {
+  width: 35%;
+  height: calc(100vh - 40px);
+  padding: 20px;
+  background: var(--background-darker);
+  border-radius: 8px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.documentViewer h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.documentPreviewContainer {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.documentPreviewContainer a {
+  color: #2196f3;
+  text-decoration: none;
+}
+
+.documentPreviewContainer a:hover {
+  text-decoration: underline;
+}
+
+.documentFrame {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.documentImage {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: white;
+  object-fit: contain;
+  aspect-ratio: 0.707;  /* A4 aspect ratio (210mm/297mm) */
+}
+
+/* Document Insights (50%) */
+.documentInsights {
+  flex: 1;
+  min-width: 50%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  overflow-y: auto;
+}
+
+.documentInsights h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.insightsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section {
+  background: var(--bg-dark);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.section:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.section h3 {
+  color: var(--text-primary);
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.list li {
+  color: var(--text-secondary);
+  padding: 1rem;
+  background: var(--bg-card);
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.list li:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.list li::before {
+  content: '⚠️';
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.details p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.details strong {
+  color: var(--text-primary);
+  min-width: 120px;
+}
+
+.tableData {
+  background: var(--bg-card);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.testTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.testTable th {
+  text-align: left;
+  padding: 16px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.testTable th:nth-child(1) { width: 25%; }  /* PARAMETER */
+.testTable th:nth-child(2) { width: 15%; }  /* VALUE */
+.testTable th:nth-child(3) { width: 15%; }  /* UNIT */
+.testTable th:nth-child(4) { width: 25%; }  /* NORMAL RANGE */
+.testTable th:nth-child(5) { width: 20%; }  /* STATUS */
+
+.testTable td {
+  padding: 14px 16px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease;
+  vertical-align: middle;
+  height: 52px;
+  line-height: 1;
+}
+
+.testTable tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.testTable tr td:first-child {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.testTable tr:last-child td {
+  border-bottom: none;
+}
+
+.statusNormal, .statusAbnormal {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--text-primary);
+  height: 24px;
+  line-height: 24px;
+}
+
+.statusNormal::before, .statusAbnormal::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 0;
+}
+
+.statusNormal::before {
+  background: #22c55e;
+}
+
+.statusAbnormal::before {
+  background: #ef4444;
+}
+
+/* Remove background colors from rows */
+tr.abnormalRow td, tr.normalRow td {
+  background: transparent;
+}
+
+tr.abnormalRow:hover td, tr.normalRow:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.testCategory {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 2rem 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.testCategory::before {
+  content: '';
+  width: 4px;
+  height: 24px;
+  background: var(--primary-color);
+  border-radius: 2px;
+}
+
+.testCategory:first-child {
+  margin-top: 0;
+}
+
+.noDocument {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 20px;
+}
+
+.loading {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+.error {
+  padding: 1rem;
+  background-color: #fff2f2;
+  border: 1px solid #ffcdd2;
+  border-radius: 4px;
+  color: #d32f2f;
+  text-align: center;
+  margin: 1rem;
+}
+
+.testItem {
+  background: var(--bg-dark);
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.03) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.testItem:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.testInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.testName {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.uploadContainer {
+  margin-top: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.fileInput {
+  display: none;
+}
+
+.uploadButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px dashed var(--border-color);
+  backdrop-filter: blur(8px);
+}
+
+.uploadButton:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.uploadButton::before {
+  content: '📄';
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Value highlighting */
+.testTable td:nth-child(2) {
+  font-weight: 500;
+}
+.testTable td:last-child {
+  padding: 14px 24px;
+  text-align: left;
+}
+
+.batchUploadContainer {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: rgba(25, 34, 49, 0.4);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px dashed #4a5568;
+}
+
+.batchUploadButton {
+  background-color: #2d3748;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 250px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.batchUploadButton:hover {
+  background-color: #4a5568;
+}
+
+.batchUploadButton.uploading {
+  background-color: #2b6cb0;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.batchUploadHint {
+  font-size: 0.85rem;
+  color: #a0aec0;
+  margin-top: 8px;
+  text-align: center;
+}

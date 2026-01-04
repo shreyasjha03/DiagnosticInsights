@@ -1,0 +1,43 @@
+The JSON file 'doc_info.json' will contain an array of doctor information with the following details:
+
+```json
+[
+  {
+    "Full_Name": "Dr. Sonia Tekchandani",
+    "Years_of_Experience": 39,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Tender Skin International",
+    "Hospital_or_Clinic_Address": "Andheri West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Suraj Shetty",
+    "Years_of_Experience": 16,
+    "Consultation_Fees": 1200,
+    "Hospital_or_Clinic_Name": "Tvaksh Advanced Skin And Hair Clinic",
+    "Hospital_or_Clinic_Address": "Andheri West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Kshama P Vibhakar",
+    "Years_of_Experience": 22,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Skin 'N' Sculpt",
+    "Hospital_or_Clinic_Address": "Andheri East, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Vaidehi Saigaonkar Newaskar",
+    "Years_of_Experience": 15,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Krasa Skin and Hair Clinic",
+    "Hospital_or_Clinic_Address": "Bandra West, Mumbai"
+  },
+  {
+    "Full_Name": "Dr. Bharti Patel",
+    "Years_of_Experience": 20,
+    "Consultation_Fees": 1200,
+    "Hospital_or_Clinic_Name": "Bella Skin & Hair Clinic",
+    "Hospital_or_Clinic_Address": "Bandra West, Mumbai"
+  }
+]
+```
+
+This JSON file includes an array of dermatologists in Mumbai, along with their full names, years of experience, consultation fees, and the name and address of the hospital or clinic they practice at. It is structured in a clean and organized manner, ready for use or further processing.

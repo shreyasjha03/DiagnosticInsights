@@ -1,0 +1,36 @@
+The final answer is the 'doc_info.json' file containing an array of doctor information. 
+
+{
+  "doctors": [
+    {
+      "Full_Name": "Dr. Harshad Joshi",
+      "Years_of_Experience": "More than a decade of rich clinical experience in Gastroenterology and Inflammatory Bowel Disease (IBD)",
+      "Consultation_Fees": "Not mentioned",
+      "Hospital_or_Clinic_Name": "Not mentioned",
+      "Hospital_or_Clinic_Address": "Not mentioned"
+    },
+    {
+      "Full_Name": "Dr. Vasudev Chowda",
+      "Years_of_Experience": "26 years",
+      "Consultation_Fees": "₹1,600 at clinic",
+      "Hospital_or_Clinic_Name": "Vasudev's Liver-Gastro & Endoscopy Centre",
+      "Hospital_or_Clinic_Address": "Chembur, Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Mehul Choksi",
+      "Years_of_Experience": "24 years",
+      "Consultation_Fees": "₹1,500",
+      "Hospital_or_Clinic_Name": "The Gastrohealth Clinic",
+      "Hospital_or_Clinic_Address": "Mumbai"
+    },
+    {
+      "Full_Name": "Dr. Sachet Chandak",
+      "Years_of_Experience": "17 years",
+      "Consultation_Fees": "₹1,200 at clinic",
+      "Hospital_or_Clinic_Name": "DIAB PLUS",
+      "Hospital_or_Clinic_Address": "Ghatkopar East, Mumbai"
+    }
+  ]
+}
+
+This JSON file 'doc_info.json' contains an array of doctor information including their full name, years of experience, consultation fees, and hospital or clinic details. Each doctor entry includes the full name, years of experience, consultation fees, hospital or clinic name, and hospital or clinic address. The 'doctors' array contains four objects representing the four doctors mentioned in the task. The first doctor's information is marked with "Not mentioned" for consultation fees, hospital or clinic name, and address as the information was not provided in the context.

@@ -1,0 +1,32 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+sqlalchemy>=2.0.0
+psycopg2>=2.9.6
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+alembic>=1.11.1
+python-multipart>=0.0.6
+google-genai
+python-jose>=3.3.0
+passlib>=1.7.4
+aiofiles>=23.1.0
+python-dotenv>=1.0.0
+PyYAML>=6.0  # For handling YAML configuration files
+
+langchain_core
+langchain_google_genai
+langchain_openai
+langchain_community
+
+unstructured
+pypdf
+pdfplumber               # Extracts text from native PDFs
+pytesseract              # Python wrapper for Tesseract OCR (for image-based text extraction)
+opencv-python-headless   # OpenCV (image processing) without GUI dependencies (for servers)
+pdf2image                # Converts PDF pages to images (required for OCR on scanned PDFs)
+Pillow                   # Image processing library (used for handling TIFF images)
+pi_heif
+
+crewai
+crewai_tools
+openai

@@ -1,0 +1,78 @@
+The content of the 'doc_info.json' file would be as follows:
+
+```json
+[
+  {
+    "Full_Name": "Dr. Nilesh Vijay Chaudhary",
+    "Years_of_Experience": 16,
+    "Consultation_Fees": 1600,
+    "Hospital_or_Clinic_Name": "Dr L H Hiranandani Hospital",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Pavan Pai",
+    "Years_of_Experience": 18,
+    "Consultation_Fees": 1200,
+    "Hospital_or_Clinic_Name": "Wockhardt Hospitals (formerly known as Umrao Hospital)",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Prashant Makhija",
+    "Years_of_Experience": 21,
+    "Consultation_Fees": 2000,
+    "Hospital_or_Clinic_Name": "Wockhardt Hospitals",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Kaustubh Mahajan",
+    "Years_of_Experience": 11,
+    "Consultation_Fees": 2000,
+    "Hospital_or_Clinic_Name": "S.L. Raheja Hospital – A Fortis Associate",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Ramesh Patankar",
+    "Years_of_Experience": 40,
+    "Consultation_Fees": 2000,
+    "Hospital_or_Clinic_Name": "S.L. Raheja Hospital – A Fortis Associate",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Pruthviraj Dabarase",
+    "Years_of_Experience": 17,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Sai Hospital Angel Care For Woman",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Anil Venkitachalam",
+    "Years_of_Experience": 17,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Sushrut Hospital and Research Center",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Kanchana Pillai",
+    "Years_of_Experience": 3,
+    "Consultation_Fees": 1500,
+    "Hospital_or_Clinic_Name": "Adi Arogyam Suman Ramesh Tulsiani Hospital",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Kasundya Gaurav Mansukhlal",
+    "Years_of_Experience": 20,
+    "Consultation_Fees": 1000,
+    "Hospital_or_Clinic_Name": "Aum Superspeciality Hospital",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  },
+  {
+    "Full_Name": "Dr. Rajesh Benny",
+    "Years_of_Experience": 22,
+    "Consultation_Fees": 2000,
+    "Hospital_or_Clinic_Name": "Fortis Hospital",
+    "Hospital_or_Clinic_Address": "Mumbai, India"
+  }
+]
+```
+
+This JSON file contains an array of doctor information. Each doctor object includes the following fields: "Full_Name", "Years_of_Experience", "Consultation_Fees", "Hospital_or_Clinic_Name", and "Hospital_or_Clinic_Address". The values for "Years_of_Experience" and "Consultation_Fees" are represented as numbers. The hospital/clinic details include the name and address. The address of all doctors' hospitals/clinics is set to "Mumbai, India" as per the context.

@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  app:
+    build: ./backend
+    ports:
+      - "8085:8000"
+    volumes:
+      - ./backend/app:/app/app
+      - ./backend/uploads:/app/uploads
+      - ./backend/alembic:/app/alembic
+      - ./backend/scripts:/app/scripts
+      - ./backend/output:/app/output
+    environment:
+      - POSTGRES_SERVER=db
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=insurance_onboarding
+      - POSTGRES_PORT=5432
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - LLAMA_API_KEY=${LLAMA_API_KEY}
+      - SERPER_API_KEY=${SERPER_API_KEY}
+      - DEFAULT_MODEL=openai
+      - UPLOAD_FOLDER=/app/uploads
+    depends_on:
+      - db
+    command: python scripts/start.py
+    networks:
+      - app-network
+
+  db:
+    image: postgres:14
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=insurance_onboarding
+    ports:
+      - "5433:5432"
+    # volumes:
+    #   - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app-network
+
+# volumes:
+#   postgres_data:
+
+networks:
+  app-network:
+    driver: bridge 
